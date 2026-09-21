@@ -1,0 +1,10 @@
+from .auth import router as auth
+from .tenants import router as tenants
+from .users import router as users
+from .students import router as students
+from .academics import router as academics
+from .attendances import router as attendances
+from .socio_economics import router as socio_economics
+from .models import router as models
+from .predictions import router as predictions
+from .audit import router as audit
