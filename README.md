@@ -94,10 +94,9 @@ Login contoh: `trisha@asgard.com` / `password123` (SUPERADMIN), lintas role: `bu
 asgard_rest/            REST API (FastAPI), 10 router
 asgard_soap/            SOAP Service (Spyne), 10 service + models
 gateway/                API Gateway (app, auth, rate_limiter, proxy)
-rest_server.py          Demo CRUD sederhana (port 8000, mandiri)
-soap_server.py          Demo CRUD sederhana (port 8001, mandiri)
 gateway_server.py       Launcher semua server
 endpoints.md            Detail daftar endpoint
+Perbandingan_REST_API_dan_SOAP.docx   Dokumen laporan (generate via generate_docx.py)
 ```
 
 ---
@@ -106,4 +105,3 @@ endpoints.md            Detail daftar endpoint
 
 - Data **in-memory** (reset saat server restart), REST & SOAP punya copy sendiri.
 - SOAP adalah satuan single-endpoint — routing operasi lewat nama fungsi di body XML.
-- Demo sederhana (`rest_server.py`, `soap_server.py`) bisa dijalankan terpisah dari ASGARD.
