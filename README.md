@@ -45,7 +45,7 @@ Instal dependency: `pip install -r requirements.txt`
 
 ---
 
-## Endpoint (42 operasi, padanan 1:1 REST ⟷ SOAP)
+## Endpoint (47 operasi, padanan 1:1 REST ⟷ SOAP)
 
 | Domain           | Jml | REST                            | SOAP (lewat gateway `/soap`) |
 |------------------|-----|---------------------------------|------------------------------|
@@ -57,7 +57,7 @@ Instal dependency: `pip install -r requirements.txt`
 | Attendances      | 4   | `/api/v1/attendances`           | `AttendanceService`          |
 | Socio-Economics  | 4   | `/api/v1/socio-economics`       | `SocioEconomicService`       |
 | ML Models        | 4   | `/api/v1/models`                | `ModelService`               |
-| Predictions      | 3   | `/api/v1/predictions`           | `PredictionService`          |
+| Predictions      | 8   | `/api/v1/predictions`           | `PredictionService`          |
 | Audit Logs       | 1   | `/api/v1/audit-logs`            | `AuditService`               |
 
 Contoh call via gateway:

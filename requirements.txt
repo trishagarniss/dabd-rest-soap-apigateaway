@@ -3,3 +3,4 @@ uvicorn
 spyne
 lxml
 httpx
+python-multipart
