@@ -4,7 +4,7 @@ Base URL: `/api/v1`
 Swagger (langsung ke REST): `http://localhost:8002/docs`
 Swagger (via Gateway): `http://localhost:8000/docs`
 
-Total: **42 endpoint**
+Total: **47 endpoint**
 
 > Semua endpoint dipanggil lewat **API Gateway** `http://localhost:8000/api/v1/...`.
 > Endpoint selain `/auth` wajib header `Authorization: Bearer <token>` (hasil login).
@@ -93,8 +93,13 @@ Total: **42 endpoint**
 | Method | Endpoint | Deskripsi |
 |--------|----------|-----------|
 | POST | `/predictions/student/{id}` | Prediksi risiko siswa |
-| POST | `/predictions/bulk` | Prediksi massal via CSV |
+| POST | `/predictions/bulk` | Prediksi massal via CSV (body JSON) |
+| POST | `/predictions/all` | Prediksi semua siswa yang belum pernah diprediksi |
+| GET | `/predictions/student/all` | Riwayat prediksi seluruh siswa |
 | GET | `/predictions/student/{id}` | Riwayat prediksi siswa |
+| GET | `/predictions/count` | Jumlah siswa unik yang sudah diprediksi |
+| GET | `/predictions` | Daftar prediksi terbaru per siswa (opsional `?risk_status=`) |
+| POST | `/predictions/upload-csv` | Upload file CSV untuk prediksi massal |
 
 ## Audit Logs (Admin only)
 
